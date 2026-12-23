@@ -1,10 +1,27 @@
-# Ollama Web Builder  
+# Ollama Web Builder
 
-A lightweight, browser‑only web application. 
+**Prompt a local model, get a working web app.** A browser-only builder for Ollama: chat your way to HTML/CSS/JS, watch the code stream into the editor, preview it live in an iframe, export the result. No accounts, no backend of its own, no telemetry — your model, your machine.
 
-**Chat with an AI model (via Ollama)** to generate, edit, and preview web‑app code in real time.  
+![Ollama Web Builder](example/img/example-screenshot.png)
 
-Build single‑file or multi‑file projects, export them, and keep a running context so the AI can keep track of your design decisions.
+<details>
+<summary>More screenshots</summary>
+
+![Multi-file project](example/img/example-screenshot-2.png)
+
+![App settings](example/img/app-settings.png)
+
+![Context settings](example/img/context-settings.png)
+
+</details>
+
+What it actually does:
+
+- **Single-file or multi-file** — one `index.html`, or `index.html` + `style.css` + `script.js`, switchable per project.
+- **Streaming chat** — the model's answer streams in and code blocks are lifted straight into the matching editor tab.
+- **Live preview** — the iframe re-renders on every keystroke.
+- **Project context** — keep the goal and the current code in scope so the model doesn't forget your design decisions.
+- **Export** — download the single file or all three, no build step, no lock-in.
 
 
 
@@ -189,7 +206,7 @@ If your server is elsewhere, change the **Ollama URL** in the Settings panel.
 
 ## License
 
-MIT © 2025 [Petr Piskáček]  
+MIT © 2026 [Petr Piskáček](https://petrpiskacek.cz)  
 See the [LICENSE](LICENSE) file for details.
 
 
